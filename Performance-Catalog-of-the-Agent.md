@@ -1,5 +1,5 @@
 <details>
-<summary>Initial State: world = [0, 1], dirty_room = [1, 1] Total Score: 2
+<summary>Initial State: world = [0, 1], dirty_room = [1, 1] <br/>Total Score: 2
 </summary>
 <p>
 
@@ -2015,7 +2015,7 @@ The roomba has completed the task(s) in the environment(s) 2 times.
 </details> 
 
 <details>
-<summary>Initial State: world = [0, 1], dirty_room = [0, 0] Total Score: 0</summary>
+<summary>Initial State: world = [0, 1], dirty_room = [0, 0] <br/>Total Score: 0</summary>
 <p>
 
 ```
@@ -4030,7 +4030,7 @@ The roomba has not completed the task(s) in the environment.
 </details> 
 
 <details>
-<summary>Initial State: world = [0, 1], dirty_room = [1, 0] Total Score: 1</summary>
+<summary>Initial State: world = [0, 1], dirty_room = [1, 0] <br/>Total Score: 1</summary>
 <p>
 
 ```
@@ -6045,7 +6045,7 @@ The roomba has completed the task(s) in the environment(s) 1 times.
 </details> 
 
 <details>
-<summary>Initial State: world = [0, 1], dirty_room = [0, 1] Total Score: 1</summary>
+<summary>Initial State: world = [0, 1], dirty_room = [0, 1] <br/>Total Score: 1</summary>
 <p>
 
 ```
@@ -8060,7 +8060,7 @@ The roomba has completed the task(s) in the environment(s) 1 times.
 </details> 
 
 <details>
-<summary>Initial State: world = [1, 0], dirty_room = [1, 1] Total Score: 2</summary>
+<summary>Initial State: world = [1, 0], dirty_room = [1, 1] <br/>Total Score: 2</summary>
 <p>
 
 ```
@@ -10075,7 +10075,7 @@ The roomba has completed the task(s) in the environment(s) 2 times.
 </details> 
 
 <details>
-<summary>Initial State: world = [1, 0], dirty_room = [0, 0] Total Score: 0</summary>
+<summary>Initial State: world = [1, 0], dirty_room = [0, 0] <br/>Total Score: 0</summary>
 <p>
 
 ```
@@ -12090,7 +12090,7 @@ The roomba has not completed the task(s) in the environment.
 </details> 
 
 <details>
-<summary>Initial State: world = [1, 0], dirty_room = [1, 0] Total Score: 1</summary>
+<summary>Initial State: world = [1, 0], dirty_room = [1, 0] <br/>Total Score: 1</summary>
 <p>
 
 ```
@@ -14105,7 +14105,7 @@ The roomba has completed the task(s) in the environment(s) 1 times.
 </details> 
 
 <details>
-<summary>Initial State: world = [1, 0], dirty_room = [0, 1]  <br />**Total Score: 1**</summary>
+<summary>Initial State: world = [1, 0], dirty_room = [0, 1]  <br />Total Score: 1</summary>
 <p>
 
 ```
