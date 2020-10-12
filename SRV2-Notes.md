@@ -5,11 +5,12 @@ from there. Use nested arrays and numbers to represent objects.
 Agent:
 * Doesn't Maintain State
 * Implement a Model-Based Agent:
-* * Simple Reflex Agent that can Maintain State
-* * If it maintains state, we don't have to make the agent move around randomly, but can prioritize moves.
+ * Simple Reflex Agent that can Maintain State
+ * If it maintains state, we don't have to make the agent move around randomly, but can prioritize moves.
 
 Pseudo-code for cells:
-`EMPTY = 0
+`
+EMPTY = 0
 DIRT = 1
 OOB = 2
 WALL = 3
