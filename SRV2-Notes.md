@@ -8,6 +8,10 @@ Agent:
  * Simple Reflex Agent that can Maintain State
  * If it maintains state, we don't have to make the agent move around randomly, but can prioritize moves.
 
+Will: We're trying to optimize for steps so we should write a dumb pathfinding algorithm to reduce number of steps. Random bumping works, but we don't want to be retracing steps over and over. We'd be losing 75% efficiency bc of randomness.
+
+A wrapping strategy could work very well. The bot keeps to the right wall for the entire map, once we get back to where it started we now assume every box that we previously tracked is now a wall and we wrap again. This will let us spiral inwards and save a lot of time. I can implement this part.
+
 Pseudo-code for cells:
 `
 EMPTY = 0
