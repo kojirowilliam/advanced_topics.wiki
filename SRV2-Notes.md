@@ -38,3 +38,7 @@ for i in range(7):
 
 Config Generator:
 * Going to restrict the walls and the obstacles. Walls have to be placed around
+
+Yamada:
+The spiral algorithm will try to find an edge and then spiral inwards, memorizing the paths that it's gone to.
+Dirty Walls: The agent will metaphorically go into the wall, then get a percept that says that its in a dirty wall, and then it will use its hose, and then it'll get a percept that says bump since the wall is now clean. So once the agent is inside the dirty wall, it shouldn't be able to move if I'm understanding this correctly. Otherwise, I wonder if we could create an environment that can go through dirty walls and into another floor with dirt. That way, the agent will have to clean dirty walls last so it finds every dirt on the floor before restricting its movement. 
