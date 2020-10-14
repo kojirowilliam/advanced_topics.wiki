@@ -2,7 +2,7 @@ Last action is what direction agent is facing.
 Block to the right is the "attached block"
 
 ### Moving towards corner
-
+Hmm.  not sure if we want to do this?   It might be weird since certain enviornments might be impossible to get to the corner, let's start without moving to corners and see if we need it.   
 
 ### Sticking to the right
 If there's no block in front of you and you're currently attached to a block, move forward.   
