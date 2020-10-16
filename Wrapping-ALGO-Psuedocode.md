@@ -9,13 +9,13 @@ If there's no block in front of you and you're currently attached to a block, mo
 If there's no block in front of you but there's no new attached block, move to your right (coun ts as turning since now you're facing up/down.       
 If there's a block or wall in front of and you're currently attached to a block, attach to the block in front of you (turning you to face right).      
 
-Universal Compass Code
+#### Universal Compass Code
 Move right. If there's a block move to next step:   
 Move forward. If there's a block move to next step:   
 Move left. If there's a block move to next step.   
 Move back. If there's a block throw **error**.   
 
-Directional Code
+#### Directional Code
 Turn towards right, move forward. If blocked, reset rotation, next step:   
 Move forward. If blocked, reset rotation, next step:   
 Turn towards left. If blocked, reset rotation, next step:   
