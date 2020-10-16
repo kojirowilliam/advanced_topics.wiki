@@ -5,21 +5,21 @@ Block to the right is the "attached block"
 Hmm.  not sure if we want to do this?   It might be weird since certain enviornments might be impossible to get to the corner, let's start without moving to corners and see if we need it.   
 
 ### Sticking to the right
-If there's no block in front of you and you're currently attached to a block, move forward.   
-If there's no block in front of you but there's no new attached block, move to your right (coun ts as turning since now you're facing up/down.    
-If there's a block or wall in front of and you're currently attached to a block, attach to the block in front of you (turning you to face right).    
+If there's no block in front of you and you're currently attached to a block, move forward.      
+If there's no block in front of you but there's no new attached block, move to your right (coun ts as turning since now you're facing up/down.       
+If there's a block or wall in front of and you're currently attached to a block, attach to the block in front of you (turning you to face right).      
 
 Universal Compass Code
-Move right. If there's a block move to next step:
-Move forward. If there's a block move to next step:
-Move left. If there's a block move to next step.
-Move back. If there's a block throw **error**.
+Move right. If there's a block move to next step:   
+Move forward. If there's a block move to next step:   
+Move left. If there's a block move to next step.   
+Move back. If there's a block throw **error**.   
 
 Directional Code
-Turn towards right, move forward. If blocked, reset rotation, next step:
-Move forward. If blocked, reset rotation, next step:
-Turn towards left. If blocked, reset rotation, next step:
-Turn around, move forward. If blocked, throw **error**.
+Turn towards right, move forward. If blocked, reset rotation, next step:   
+Move forward. If blocked, reset rotation, next step:   
+Turn towards left. If blocked, reset rotation, next step:   
+Turn around, move forward. If blocked, throw **error**.   
 
 ### Spiraling
 If you've returned to the place you were before, and you don't have previous blocks in both possible directions, try to move to the left of the attached block.    
